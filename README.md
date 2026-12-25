@@ -1,17 +1,17 @@
 # Othmane Rmaily
 
-### IT Support Specialist · Full-Stack Developer
+### Full Stack DevOps
 
 Casablanca, Morocco
 
-I work in IT support in a banking environment, helping users by phone and in person, and I build clean, fast web applications with React and Laravel.
+I build and deploy clean, fast web applications — from responsive frontends and APIs to deployment pipelines.
 
-Founder of [OR05 AGENCY](https://or05-agency.vercel.app) — website creation and digitalisation for restaurants and local businesses.
+Licence Pro in Full Stack & DevOps — FSAC, Casablanca.
 
 ## What I do
 
-- **IT Support** — incident management with ServiceNow, Active Directory, remote support, workstation deployment, hardware and software troubleshooting
-- **Web Development** — responsive, phone-first websites and web applications, from design to deployment
+- **Full-Stack Development** — responsive, phone-first web applications with React and Laravel
+- **DevOps** — Git-based workflows, deployment pipelines from GitHub to Vercel, Linux environments
 - **Currently learning** — cybersecurity
 
 ## Tech stack
@@ -20,7 +20,7 @@ Founder of [OR05 AGENCY](https://or05-agency.vercel.app) — website creation an
 
 **Backend & data:** Laravel · SQL Server
 
-**IT & tools:** ServiceNow · Active Directory · Linux · Git · GitHub · Vercel
+**DevOps & tools:** Git · GitHub · Vercel · Linux
 
 ## Featured work
 
@@ -28,13 +28,8 @@ Founder of [OR05 AGENCY](https://or05-agency.vercel.app) — website creation an
 |---|---|
 | [Salaire Simulator](https://github.com/Othmane-rmaily/salaire-simulator) | Moroccan net-salary simulator with full annual tax calculation, detailed payslip and PDF report — [live site](https://salaire-simulator.vercel.app) |
 | [Argan Beauty](https://github.com/Othmane-rmaily/argan-beauty) | E-commerce website for premium argan-based cosmetic products, built with React, Laravel and Tailwind CSS |
-| [OR05 AGENCY](https://or05-agency.vercel.app) | My web agency — website creation and digitalisation for restaurants and local businesses |
 
-Most client work is in private repositories. Selected live projects are available through [OR05 AGENCY](https://or05-agency.vercel.app).
-
-## Certifications
-
-- ServiceNow Micro-Certification — Welcome to ServiceNow (2026)
+Most client work is in private repositories.
 
 ## Languages
 
